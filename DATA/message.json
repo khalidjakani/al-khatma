@@ -1,0 +1,10 @@
+[
+    {
+        "version": "2.0.3"
+    },
+    [
+        {
+            "Message":"\n\tWe found new version({}).\n\tEnter in Command Line this command: \n\n\t\tpip install AL-Khatma-lib -U \n\n\t\tOR:\n\n\t\tpip install AL-Khatma-lib --upgrade\n\n"
+        }
+    ]
+]

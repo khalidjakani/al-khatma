@@ -1,0 +1,30 @@
+[
+    {
+        "name_folder" : "DATA",
+        "files" : [
+            "loging.log",
+            "quran_books.json",
+            "Language/main.json",
+            "Language/bn.json",
+            "Language/zh.json",
+            "Language/es.json",
+            "Language/fr.json",
+            "Language/id.json",
+            "Language/ru.json",
+            "Language/sv.json",
+            "Language/tr.json",
+            "Language/ur.json",
+            "Tafser/mukhtasar.json",
+            "Tafser/muyassar.json",
+            "Adkar/adkar.json",
+            "path_system.json"
+        ]
+    },
+    {
+        "name_folder": "Logo",
+        "files":[
+            "AL_Khatma_logo_one.png",
+            "AL_Khatma_LOGO_two.png"
+        ]
+    }
+]
